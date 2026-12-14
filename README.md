@@ -50,4 +50,4 @@ The [project guide](code/README.md) documents the research workflow. The aggrega
 
 ## Authorship
 
-Rui Geng and Xinshu Yu contributed equally to this project. Names appear in alphabetical order by family name. Citation metadata is available in [CITATION.cff](CITATION.cff).
+Names appear in alphabetical order by family name. Citation metadata is available in [CITATION.cff](CITATION.cff).
