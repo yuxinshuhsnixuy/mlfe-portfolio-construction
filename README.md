@@ -1,7 +1,7 @@
 # Machine Learning for Portfolio Construction and Trading
 
 **[Rui Geng](https://github.com/RyeGeng)** · **[Xinshu Yu](https://github.com/yuxinshuhsnixuy)**  
-Equal contributors · New York University · Machine Learning in Financial Engineering · Team 2-T1
+New York University · Machine Learning in Financial Engineering · Team 2-T1
 
 [Read the report](report/Final_Project_Report.pdf) · [View the slides](slides/Final_Project_Slides.pdf) · [Download the PowerPoint](slides/Final_Project_Slides.pptx) · [Reproduction guide](code/README.md)
 
