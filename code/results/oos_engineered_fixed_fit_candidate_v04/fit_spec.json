@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "scope": "engineered_8_full_pool",
+  "train_start": "2006-01",
+  "train_end": "2019-11",
+  "fit_date": "2020-01-31",
+  "training_rows": 83101,
+  "training_months": 167,
+  "training_key_sha256": "9e5b3248f97844dd68ad93cdcf9df12de13f4ca3b0d4b9faacc1db14f38a6b70",
+  "training_target_clock_sha256": "64c80c3008af817f4b974f6ccc106e522f40dd9857ac1dfd2907128e520c714d",
+  "features": [
+    "eng_mom_6_1",
+    "eng_rev_21d",
+    "eng_idio_vol_252d",
+    "eng_vol_stress_21_252",
+    "eng_share_turnover_21d",
+    "eng_log_market_cap",
+    "eng_beta_252d",
+    "eng_sector_mom_6_1_resid"
+  ],
+  "model_kinds": {"E1": "ridge", "E2": "lightgbm", "E3": "random_forest"},
+  "configuration": {"seed": 42, "lightgbm_threads": 4},
+  "train_csv": "results/oos_engineered_buffer_input_v04/raw_crosscheck/engineered_fixed_fit_input.csv",
+  "input_manifest": "results/oos_engineered_buffer_input_v04/Input_Preparation_Manifest.json",
+  "params_json": "results/engineered_validation_v04/tune/selected_params.json",
+  "tune_manifest": "results/engineered_validation_v04/tune/manifest.json",
+  "expected_input_sha256": {
+    "results/oos_engineered_buffer_input_v04/raw_crosscheck/engineered_fixed_fit_input.csv": "14142237fedc17ccd2c8a7a4b6b7da43b765533e7d8adfc2ef5e92dc853bbf05",
+    "results/oos_engineered_buffer_input_v04/Input_Preparation_Manifest.json": "a72eb79405407aff636d348a0fa920094350334e8eb639723b8ad3b7f10dcf06",
+    "results/engineered_validation_v04/tune/selected_params.json": "7eba055c1eadc48e0cb54a78e0fa073df9185d625f44c1859aef28b6b930baf1",
+    "results/engineered_validation_v04/tune/manifest.json": "0b220f75240daf832e744ba4180a2e3688dcf1ce74d3c58b72e3e2781987f833",
+    "OOS_Engineered_Buffer_Snapshot_Addendum.md": "1dc950320865367d3a77f7d27bb5cb9f90a781216392e2bb21a990e8fcfd55dd"
+  },
+  "estimator_source_sha256": {
+    "portfolio_fe/__init__.py": "8e6fa281ed8580c14e38e0f49d94bf3b95cc51de7372e732cb6ec70ebe810e1a",
+    "portfolio_fe/config.py": "c461be63a0ec1229a39e5d2e6bbd900d00a6057886936fc1f1bd960ea7824bfe",
+    "portfolio_fe/features.py": "4f3e58b7242226f22faef6513813c31afed0eb56a279406ba54f9d5443d70cdb",
+    "portfolio_fe/models.py": "45c0b7517e4c11916a2b74ea428abfec1def20aeb9c74a1796ae0625311777ff",
+    "portfolio_fe/trade_calendar.py": "b07d0d3d52ad338707bf23d0f68f2486ee8e3b80d04562fbf331e937476c8f1d"
+  },
+  "package_versions": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.6.1",
+    "lightgbm": "4.7.0",
+    "joblib": "1.4.2"
+  }
+}

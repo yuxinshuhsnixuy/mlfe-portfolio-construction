@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "scope": "engineered_8_full_pool",
+  "retain_limits": [60, 80],
+  "output_dir": "results/formal_oos_engineered_v04/e_01_buffer_replay_research_v2_equal",
+  "inputs": {
+    "strict_spec": {
+      "path": "results/oos_engineered_top50_replay_candidate_v04/replay_spec.json",
+      "sha256": "5e134f4a96e93df0ad719799287313f761ec51daf95ec7d21b1ad4edbb0e207e"
+    },
+    "strict_50_50_completion": {
+      "path": "results/formal_oos_engineered_v04/e_01_replay_research_v2_equal/manifest.json",
+      "sha256": "441b4d468a39eb6c8b3ba1db6d52838ba31646948901652b09ca4a712b9ecd5d"
+    },
+    "engineered_addendum": {
+      "path": "OOS_Engineered_Buffer_Snapshot_Addendum.md",
+      "sha256": "1dc950320865367d3a77f7d27bb5cb9f90a781216392e2bb21a990e8fcfd55dd"
+    },
+    "buffer_readiness": {
+      "path": "results/oos_engineered_buffer_input_v04/OOS_Engineered_Buffer_Readiness.md",
+      "sha256": "a7912a8f5e2711194e8202003e4cb9e7e8aa91793ca762ea96e2ae6a5463ca90"
+    }
+  }
+}

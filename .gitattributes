@@ -1,0 +1,7 @@
+# Keep original line endings for source code used in reproducibility checks.
+/code/** -text
+/docs/** -text
+/report/** -text
+/slides/** -text
+*.pdf binary
+*.pptx binary

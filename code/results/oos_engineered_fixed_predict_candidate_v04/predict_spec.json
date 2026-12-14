@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "scope": "engineered_8_full_pool",
+  "fit_run": "results/formal_oos_engineered_v04/e_01",
+  "fit_manifest_sha256": "51955c01ba5a300fa83d5ec42c114bf443f7333709356c82e7c07ff3fac48a90",
+  "output_dir": "results/formal_oos_engineered_v04/e_01_predictions",
+  "features_csv": "results/oos_engineered_buffer_input_v04/features/engineered_features_oos_70_months.csv",
+  "schedule_csv": "results/oos_engineered_buffer_input_v04/features/engineered_oos_schedule.csv",
+  "core_predictions_csv": "results/formal_oos_v04/core_03/predictions/predictions.csv",
+  "core_predictions_manifest": "results/formal_oos_v04/core_03/predictions/manifest.json",
+  "prepared_manifest": "results/oos_engineered_buffer_input_v04/Input_Preparation_Manifest.json",
+  "expected_input_sha256": {
+    "results/oos_engineered_buffer_input_v04/features/engineered_features_oos_70_months.csv": "dca234ed235b387bd37fca6ab9ae6261856bf1b431207bdfee623c2cd04024f1",
+    "results/oos_engineered_buffer_input_v04/features/engineered_oos_schedule.csv": "0f86b3e5e6831301908d9f3dd6b7e3fa15590b4201be10afd0624127347b5f99",
+    "results/formal_oos_v04/core_03/predictions/predictions.csv": "b9b76d1229fdd75b0f6620aaf4a0a55fce2487ad771701c4ceb21878a91404a4",
+    "results/formal_oos_v04/core_03/predictions/manifest.json": "6176c5a3e914701fa928949d6aed4962a5c08c268174e786122b9af0d9da3e96",
+    "results/oos_engineered_buffer_input_v04/Input_Preparation_Manifest.json": "a72eb79405407aff636d348a0fa920094350334e8eb639723b8ad3b7f10dcf06"
+  },
+  "feature_columns": [
+    "eng_mom_6_1",
+    "eng_rev_21d",
+    "eng_idio_vol_252d",
+    "eng_vol_stress_21_252",
+    "eng_share_turnover_21d",
+    "eng_log_market_cap",
+    "eng_beta_252d",
+    "eng_sector_mom_6_1_resid"
+  ],
+  "fit_date": "2020-01-31",
+  "first_signal_month": "2020-01",
+  "last_signal_month": "2025-10",
+  "expected_rows": 35082,
+  "expected_months": 70,
+  "forecast_key_sha256": "76c2507efbe03dc7ffc13eb84f58029e889a5348ed6a8f0f44b11374d5a97981",
+  "source_sha256": {
+    "portfolio_fe/__init__.py": "8e6fa281ed8580c14e38e0f49d94bf3b95cc51de7372e732cb6ec70ebe810e1a",
+    "portfolio_fe/models.py": "45c0b7517e4c11916a2b74ea428abfec1def20aeb9c74a1796ae0625311777ff",
+    "portfolio_fe/features.py": "4f3e58b7242226f22faef6513813c31afed0eb56a279406ba54f9d5443d70cdb",
+    "portfolio_fe/config.py": "c461be63a0ec1229a39e5d2e6bbd900d00a6057886936fc1f1bd960ea7824bfe",
+    "portfolio_fe/metrics.py": "316d74dab5e98943111f19824df00becf8ea9de03d37303351910666ddeedce7",
+    "portfolio_fe/trade_calendar.py": "b07d0d3d52ad338707bf23d0f68f2486ee8e3b80d04562fbf331e937476c8f1d",
+    "portfolio_fe/pipeline.py": "7f097976eb3ba797d92bb9198298d23649c67b57983e410e7c0dbb0088f1b95a",
+    "portfolio_fe/data.py": "a91a241d667e7afe15622eb3a0f299850e9b21cdf6acd00c07161e99ef43cd14",
+    "pre_oos_audit/fixed_batch.py": "c7d071ab8dc10323eef942df7661c9bf4dccb28f53ce18d443152e5cf162a254",
+    "results/oos_engineered_fixed_fit_candidate_v04/fit_fixed.py": "72056dad519f9fffdb0cdd429a3affe02d4fecc5fff260db077c34eacd99a283"
+  }
+}

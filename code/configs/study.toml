@@ -1,0 +1,23 @@
+[study]
+train_start = "2006-01"
+initial_train_end = "2015-11"
+validation_start = "2016-01"
+validation_end = "2019-11"
+test_start = "2020-01"
+test_end = "2025-10"
+initial_fit_date = "2016-01-29"
+final_fit_date = "2020-01-31"
+seed = 42
+lightgbm_threads = 4
+candidate_budget = 8
+pca_variance = 0.90
+minimum_peers = 3
+winsor_limits = [0.01, 0.99]
+valuation_max_age = 185
+top_n = 50
+cost_bps = [0, 5, 10, 25]
+main_cost_bps = 5
+fallback_delret = -0.30
+fallback_sensitivity = [-0.10, -1.00]
+hac_lags = 3
+annual_days = 252

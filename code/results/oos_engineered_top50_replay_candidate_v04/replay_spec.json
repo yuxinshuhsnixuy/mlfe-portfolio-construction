@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scope": "engineered_8_full_pool",
+  "model_pairs": {
+    "E1": "M1",
+    "E2": "M2",
+    "E3": "M5"
+  },
+  "output_dir": "results/formal_oos_engineered_v04/e_01_replay_research_v2_equal",
+  "inputs": {
+    "e_predictions": {
+      "path": "results/formal_oos_engineered_v04/e_01_predictions/predictions.csv",
+      "sha256": "787d76ebf7c7938fd535040c8d5338d82323f44f65aee6c1bae6fcd7ab332c1c"
+    },
+    "e_manifest": {
+      "path": "results/formal_oos_engineered_v04/e_01_predictions/manifest.json",
+      "sha256": "1b74c2e10201bafeab001acbad7fa845e336cf57224eb5d4715f4ddb8d7bd2de"
+    },
+    "e_external_receipt": {
+      "path": "results/formal_oos_engineered_v04/e_01_predict_external_receipt.json",
+      "sha256": "1bce55744c5c6e9b46fd0b1ed375472dabbc68f14b545ff2c01a4066ad4b6e45"
+    },
+    "raw_predictions": {
+      "path": "results/formal_oos_v04/core_03/predictions/predictions.csv",
+      "sha256": "b9b76d1229fdd75b0f6620aaf4a0a55fce2487ad771701c4ceb21878a91404a4"
+    },
+    "raw_prediction_manifest": {
+      "path": "results/formal_oos_v04/core_03/predictions/manifest.json",
+      "sha256": "6176c5a3e914701fa928949d6aed4962a5c08c268174e786122b9af0d9da3e96"
+    },
+    "raw_completion": {
+      "path": "results/formal_oos_v04/core_03/replay_research_v2_equal/complete/manifest.json",
+      "sha256": "dab9ed6bcfe2e1d5c2dd2223eb9ad2b861ebed5e1b747814e9e765e6a35fd635"
+    },
+    "core_replay_review": {
+      "path": "results/core03_replay_independent_review_v04/Pre_OOS_Review_Receipt.json",
+      "sha256": "933fce1bd34c59654d628198f34d7927b1598294dcbc6455d63f7b19ff015b0f"
+    },
+    "policy": {
+      "path": "results/formal_oos_policy_review_v04/Settlement_Policy_Core_03_Research_v2.json",
+      "sha256": "6015f303e92bca35d68fc35827761cd96f60b6c7d0ae849d34d00a2e11387cdc"
+    },
+    "prepared_manifest": {
+      "path": "results/real_data_prepared_v04_r1/manifest.json",
+      "sha256": "48c80ac21cb6275f4867630d2dcaddb0d27d0cc454d6e9e0139d2b515089ab1b"
+    },
+    "prepared_panel": {
+      "path": "results/real_data_prepared_v04_r1/panel_full.csv",
+      "sha256": "e8c72cc8728f78cfd3188ea68270fd5ddb3f5aba07e8b7234addb244d36b2230"
+    },
+    "prepared_schedule": {
+      "path": "results/real_data_prepared_v04_r1/schedule.csv",
+      "sha256": "f038b554bf064d07cf466a2be08188ce0da6164b052228ca9c35d44c3adf372c"
+    },
+    "engineered_schedule": {
+      "path": "results/oos_engineered_buffer_input_v04/features/engineered_oos_schedule.csv",
+      "sha256": "0f86b3e5e6831301908d9f3dd6b7e3fa15590b4201be10afd0624127347b5f99"
+    },
+    "preregistration": {
+      "path": "OOS_Preregistration_v1.md",
+      "sha256": "ed1024b19c7e4aa54ebff8d1271f0bca1e3b6b7a45ee87ca7c72bfc29e86d650"
+    },
+    "engineered_addendum": {
+      "path": "OOS_Engineered_Buffer_Snapshot_Addendum.md",
+      "sha256": "1dc950320865367d3a77f7d27bb5cb9f90a781216392e2bb21a990e8fcfd55dd"
+    }
+  },
+  "core_sources": [
+    "portfolio_fe/__init__.py",
+    "portfolio_fe/backtest.py",
+    "portfolio_fe/config.py",
+    "portfolio_fe/data.py",
+    "portfolio_fe/metrics.py",
+    "portfolio_fe/models.py",
+    "portfolio_fe/oos_evaluation.py",
+    "portfolio_fe/pipeline.py",
+    "portfolio_fe/rank_weight.py",
+    "portfolio_fe/replay_checkpoints.py",
+    "portfolio_fe/returns.py",
+    "portfolio_fe/settlement.py",
+    "portfolio_fe/settlement_ledger.py",
+    "portfolio_fe/settlement_v2.py",
+    "portfolio_fe/settlement_integration_evidence.py",
+    "portfolio_fe/trade_calendar.py",
+    "pre_oos_audit/replay.py",
+    "pre_oos_audit/leakage.py",
+    "pre_oos_audit/settlement_integration.py"
+  ]
+}

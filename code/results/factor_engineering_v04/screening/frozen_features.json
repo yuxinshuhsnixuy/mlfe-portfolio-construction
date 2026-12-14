@@ -1,0 +1,266 @@
+{
+  "recorded_utc": "2026-12-09T19:25:28+00:00",
+  "inputs": {
+    "research_plan_sha256": "f86f14181732baa7f0737f60e760d4ba3e578996b9cdf3700a2a9210a3efb452",
+    "prepared_manifest_sha256": "48c80ac21cb6275f4867630d2dcaddb0d27d0cc454d6e9e0139d2b515089ab1b",
+    "panel_sha256": "e8c72cc8728f78cfd3188ea68270fd5ddb3f5aba07e8b7234addb244d36b2230",
+    "schedule_sha256": "f038b554bf064d07cf466a2be08188ce0da6164b052228ca9c35d44c3adf372c",
+    "handoff_sha256": {
+      "daily_market": "57d2c7caae4cd926997a2a5b5c549794baf99ac9741a564a16b0b485a1e47ea2",
+      "benchmark_daily": "271fb0e52d13f80b8569083a9407e6680a21ec414b28ea1592df69864d4728c0"
+    }
+  },
+  "formula_sha256": {
+    "factor_engineering_daily.py": "3d0ef5d5a6b96a75e607662b24f2c0f6ff17d68a6478b76ebf22b5ca4cf13c5e",
+    "factor_engineering_transforms.py": "193ddad420be476b7e34bc17963b72e7f7cf6ebfb03c99cbfec04dca8b55e444",
+    "factor_engineering_metrics.py": "930dae1d740e17d29c9225098a1df3c97105fde665081e20bfc0bd0146fa2702",
+    "factor_engineering_protocol.py": "03a6bb31477e09354c2537e0a201cd0f0c53f642d83633aaf2d1521dff9e7d19",
+    "factor_engineering_study.py": "68982dfd9527437a45d187a82e4010a76f36f0358684f934e6df7a25469ea90b"
+  },
+  "protocol": {
+    "formula_version": "engineering-v04.1",
+    "daily_candidates": [
+      "rev_21d",
+      "mom_3_1",
+      "mom_6_1",
+      "risk_adj_mom_6_1",
+      "residual_mom_6_1",
+      "amihud_21d",
+      "share_turnover_21d",
+      "abnormal_turnover",
+      "downside_vol_63d",
+      "high52w_distance"
+    ],
+    "derived_candidates": [
+      "log_market_cap",
+      "vol_stress_21_252",
+      "sector_mom_6_1",
+      "sector_mom_6_1_resid",
+      "ma50_200_resid",
+      "dollar_volume_size_resid"
+    ],
+    "core_priority": {
+      "medium_horizon_momentum": [
+        "mom_6_1",
+        "mom_3_1",
+        "mom_12_1"
+      ],
+      "short_term_reversal": [
+        "rev_21d"
+      ],
+      "idiosyncratic_risk": [
+        "idio_vol_252d",
+        "vol_252d"
+      ],
+      "volatility_stress": [
+        "vol_stress_21_252",
+        "vol_63d"
+      ],
+      "trading_activity": [
+        "share_turnover_21d",
+        "dollar_volume_size_resid",
+        "avg_dollar_volume_21d"
+      ],
+      "size": [
+        "log_market_cap"
+      ],
+      "market_risk": [
+        "beta_252d"
+      ],
+      "industry_relative": [
+        "sector_mom_6_1_resid",
+        "sector_mom_6_1",
+        "sector_relative_6m"
+      ]
+    },
+    "optional_priority": [
+      "amihud_21d",
+      "ma50_200_resid",
+      "high52w_distance",
+      "downside_vol_63d"
+    ],
+    "thresholds": {
+      "coverage": 0.98,
+      "min_monthly_coverage": 0.95,
+      "max_abs_spearman": 0.75,
+      "min_abs_partial_ic": 0.008,
+      "min_abs_partial_t": 1.25,
+      "min_aligned_blocks": 3,
+      "max_optional": 3
+    },
+    "blocks": [
+      [
+        "B1",
+        "2006-01",
+        "2008-06"
+      ],
+      [
+        "B2",
+        "2008-07",
+        "2010-12"
+      ],
+      [
+        "B3",
+        "2011-01",
+        "2013-06"
+      ],
+      [
+        "B4",
+        "2013-07",
+        "2015-11"
+      ]
+    ],
+    "parent_map": {
+      "rev_21d": [
+        "mom_3m",
+        "mom_6m"
+      ],
+      "mom_3_1": [
+        "mom_3m",
+        "rev_21d"
+      ],
+      "mom_6_1": [
+        "mom_6m",
+        "rev_21d"
+      ],
+      "risk_adj_mom_6_1": [
+        "mom_6_1",
+        "vol_63d"
+      ],
+      "residual_mom_6_1": [
+        "mom_6_1",
+        "beta_252d"
+      ],
+      "amihud_21d": [
+        "avg_dollar_volume_21d",
+        "log_market_cap"
+      ],
+      "share_turnover_21d": [
+        "avg_dollar_volume_21d",
+        "log_market_cap"
+      ],
+      "abnormal_turnover": [
+        "relative_volume",
+        "share_turnover_21d"
+      ],
+      "downside_vol_63d": [
+        "vol_63d",
+        "beta_252d",
+        "idio_vol_252d"
+      ],
+      "high52w_distance": [
+        "mom_6m",
+        "mom_12_1"
+      ],
+      "log_market_cap": [
+        "avg_dollar_volume_21d"
+      ],
+      "vol_stress_21_252": [
+        "vol_21d",
+        "vol_252d"
+      ],
+      "sector_mom_6_1": [
+        "mom_6_1",
+        "sector_relative_6m"
+      ],
+      "sector_mom_6_1_resid": [
+        "mom_6_1",
+        "sector_relative_6m"
+      ],
+      "ma50_200_resid": [
+        "mom_6m",
+        "ma20_60"
+      ],
+      "dollar_volume_size_resid": [
+        "log_market_cap",
+        "share_turnover_21d"
+      ]
+    },
+    "paired_raw": {
+      "mom_3_1": "mom_3m",
+      "mom_6_1": "mom_6m",
+      "risk_adj_mom_6_1": "mom_6m",
+      "residual_mom_6_1": "mom_6m",
+      "vol_stress_21_252": "vol_21d",
+      "share_turnover_21d": "avg_dollar_volume_21d",
+      "dollar_volume_size_resid": "avg_dollar_volume_21d",
+      "abnormal_turnover": "relative_volume",
+      "sector_mom_6_1": "sector_relative_6m",
+      "sector_mom_6_1_resid": "sector_relative_6m",
+      "ma50_200_resid": "ma50_200",
+      "downside_vol_63d": "vol_63d"
+    },
+    "preprocessing_sensitivity": [
+      "mom_6_1",
+      "vol_stress_21_252",
+      "share_turnover_21d",
+      "amihud_21d",
+      "avg_dollar_volume_21d"
+    ]
+  },
+  "scope": "initial_train_only",
+  "validation_results_observed": false,
+  "frozen_utc": "2026-12-09T19:26:57+00:00",
+  "selected": [
+    "mom_6_1",
+    "rev_21d",
+    "idio_vol_252d",
+    "vol_stress_21_252",
+    "share_turnover_21d",
+    "log_market_cap",
+    "beta_252d",
+    "sector_mom_6_1_resid"
+  ],
+  "model_input_order": [
+    "eng_mom_6_1",
+    "eng_rev_21d",
+    "eng_idio_vol_252d",
+    "eng_vol_stress_21_252",
+    "eng_share_turnover_21d",
+    "eng_log_market_cap",
+    "eng_beta_252d",
+    "eng_sector_mom_6_1_resid"
+  ],
+  "preprocessing": {
+    "winsor_limits": [
+      0.01,
+      0.99
+    ],
+    "population_z_score": true,
+    "eligible_pool": "all_final_engineered_complete_case_r1_eligible_signal_rows"
+  },
+  "screening_sha256": {
+    "protocol_precommit.json": "655b8813d2bc74d094f4e59988b3fa00537a85c4494f31284f085535a0ad227a",
+    "tables/candidate_correlations.csv": "b0777c3d231b0c8eb3d4ad2b2a4e69cff21b037ada9832114eef8af50b1aa4ea",
+    "tables/candidate_correlations_monthly.csv": "1459eba9f6514ddb7e92a2686cab1b0a7fcee05ca8d52e81138c8eda1c751005",
+    "tables/candidate_coverage_monthly.csv": "bdd5609d42d0f2f42564491a0b301bfd0c40f04dfa5e30e367fd773310b5ce37",
+    "tables/candidate_coverage_summary.csv": "ac774f5ea38bd30709fa0e9661f0eb849ad4cf7fa53d7b8b7c1a6cf982dc13be",
+    "tables/candidate_decile_curve_summary.csv": "ee346e08f04e08854ac0e561b53fd0a4ab3ddd1e91548c585b6ab796fb642045",
+    "tables/candidate_decile_monotonicity.csv": "9c3c8a570594d63bb440343b7d5582c5c4aa4582ba04075cf341859bce42aa5b",
+    "tables/candidate_decile_monotonicity_monthly.csv": "b00395893282e2e33cf7601692ed1acbeda9bd6399d4b85343cf6288129802fe",
+    "tables/candidate_decile_spreads.csv": "641172e12b58e8c75760d29e7aa8e86ab158f91ec02f810673e25522e190b098",
+    "tables/candidate_decile_tails_monthly.csv": "a8adc1af5686ce80e726e586c5cb3df9d9293373e2cf9131c0326380b881abd8",
+    "tables/candidate_deciles_monthly.csv": "4e01e029cc92c5bdfd7ec4d4a223febfdf2b964d177e32aa871498becbf3fc3d",
+    "tables/candidate_distributions.csv": "ac43c91cbae3f787ac590536a3a6034e49ef7fb0b3b9944b0c196b0febf0a4a8",
+    "tables/candidate_geometry.csv": "9a735311ba311d89befde6545a037de163704e0e8b73e673754b014d96013adf",
+    "tables/candidate_ic_annual.csv": "869769c7200bca0307ecceaca2845aa38ab3a8829d337fceb52b083ab6ceae08",
+    "tables/candidate_ic_blocks.csv": "71cae09f745ddb237adbe865380be6dcffa4caca1c77c26da6978e924f1e40c0",
+    "tables/candidate_ic_monthly.csv": "423f551ca557a5e75c145c35e6eacb22eb0d5aea03c7aede88209fb8331971fc",
+    "tables/candidate_ic_summary.csv": "11552c998ff428524c9a05a399e99926cc82b7f621f68d44339e665f5b39a544",
+    "tables/candidate_partial_ic_summary.csv": "ceb16eb435d8e7f740c0fd2f4fc96204becddbd082ba760613886e61accbff94",
+    "tables/candidate_persistence.csv": "e5d7d06d65e4338b1a25d3991a690dee681500e2bd292f26ddf78b213517c3f9",
+    "tables/candidate_persistence_monthly.csv": "3526163b4a7512a3c56b5014d32e1aa00ccd696b947e3d7a7caaff5d81be0225",
+    "tables/candidate_turnover.csv": "c886b728ad2190c004ba0a66180f509473daadc327c1b0101d01bb2a9d1f2eb2",
+    "tables/candidate_turnover_monthly.csv": "ac58882f6ce4b18fbcf276645499c7001cdde5200923c2f677e39d3904d24df4",
+    "tables/candidate_vif.csv": "7e7a3300596c1fdcf58c396735e35bd9495088100d76398cac8a927800654354",
+    "tables/initial_candidate_selection.csv": "39973a96b92c25d906f614cd93028bc322e1b46427c017575312c6261d38753c",
+    "tables/paired_raw_ic_monthly.csv": "e1164050501cdb55161479ef8ee0e79c2ee47e64c5cf7234b1b734bb4746357b",
+    "tables/paired_raw_ic_summary.csv": "19f06e0fe9625f8cb64659121f2ffa805ae9d1c16d74da96f632435823c46a4d",
+    "tables/preprocessing_monthly.csv": "83cdd04bc070227f6c25f2246169588f1a4c859890343e3ef4eb13b2e2ce156d",
+    "tables/preprocessing_summary.csv": "e57ea5f5458163ec3652ede843f37b80ae6bc7ec675e6a3a410cacc52259307e",
+    "tables/raw_exposure_distributions.csv": "0e284fd18243971be5a28bda26b34e215542272c275f3a582f161cf26d01675f"
+  },
+  "initial_label_cutoff": "2016-01-29",
+  "initial_effective_labels": 59049,
+  "initial_scoring_key_sha256": "6ccf8abfb3459de1ce5c96cf56a1e916871418a7d3c7c47894a7075fa90817ec"
+}
